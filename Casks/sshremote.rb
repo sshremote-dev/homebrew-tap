@@ -1,6 +1,6 @@
 cask "sshremote" do
-  version "0.33.28"
-  sha256 "3b2e05710c978728bc3d472da621ed20790bf2a66482bbdb1f5c06786f59b4a5"
+  version "0.33.29"
+  sha256 "14352d9183abcf666cc252ea2f4d8b1fe5b5797eb8d8ab5f0a57717315c47fa1"
 
   url "https://github.com/sshremote-dev/sshremote/releases/download/v#{version}/sshremote-macos.zip"
   name "SSH Remote"

@@ -1,19 +1,19 @@
 class Sshremote < Formula
   desc "One workspace for all your servers and projects"
   homepage "https://sshremote.dev/"
-  version "0.33.26"
+  version "0.33.27"
   license "MIT"
 
   depends_on :linux
 
   on_linux do
     on_intel do
-      url "https://github.com/sshremote-dev/sshremote/releases/download/v0.33.26/sshremote-linux-x86_64"
-      sha256 "accebef9e8bd27bb590ad4ef8439d6d8d8c9f89a0c46605ea4319392cf4280fc"
+      url "https://github.com/sshremote-dev/sshremote/releases/download/v0.33.27/sshremote-linux-x86_64"
+      sha256 "49a135dec7093b252d368482885b3b1667ee21f8de1e593c3c9f13bdcc4b479a"
     end
     on_arm do
-      url "https://github.com/sshremote-dev/sshremote/releases/download/v0.33.26/sshremote-linux-aarch64"
-      sha256 "64e0126549b627160f7987804ce2fa4ba44bb92717da1cfb718b6fae4826341d"
+      url "https://github.com/sshremote-dev/sshremote/releases/download/v0.33.27/sshremote-linux-aarch64"
+      sha256 "8f988fbf5a93b25c6fe73ebdd10b32e8890713d3bcf080a5f1844996d6dced7f"
     end
   end
 
